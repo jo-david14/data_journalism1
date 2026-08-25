@@ -22,7 +22,7 @@ export default function Constat() {
           La production locale, fer de lance d'une économie qui se veut souveraine et
           prospère, joue ici un rôle clé. Mais au cours des derniers mois, des
           acteurs ont vu une partie de leur stock pourrir dans les entrepôts,
-          saturés de riz importé — d'où le blocage des importations décidé en
+          saturés de riz importé  d'où le blocage des importations décidé en
           juillet 2026 pour un mois.
         </p>
       </Reveal>

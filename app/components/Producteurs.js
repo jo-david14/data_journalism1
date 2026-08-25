@@ -9,7 +9,7 @@ const etapes = [
     img: "/images/plan2030.jpg",
     titre: "Dembo Diabang, un hectare en Casamance",
     texte:
-      "En Casamance, Dembo Diabang cultive le riz depuis l'enfance. Passé par l'école coranique, monogame, il exploite environ un hectare — d'abord pour l'autoconsommation du ménage.",
+      "En Casamance, Dembo Diabang cultive le riz depuis l'enfance. Passé par l'école coranique, monogame, il exploite environ un hectare  d'abord pour l'autoconsommation du ménage.",
   },
   {
     label: "LA PARCELLE DE DEMBO",
@@ -23,14 +23,14 @@ const etapes = [
     img: "/images/pluie.jpg",
     titre: "El Hadj Sagna, l'homme de la pluie",
     texte:
-      "Toujours en Casamance, El Hadj Sagna cultive le riz depuis l'enfance. Niveau primaire, monogame, il exploite environ deux hectares de riz pluvial — là encore, pour l'autoconsommation.",
+      "Toujours en Casamance, El Hadj Sagna cultive le riz depuis l'enfance. Niveau primaire, monogame, il exploite environ deux hectares de riz pluvial  là encore, pour l'autoconsommation.",
   },
   {
     label: "LA PARCELLE D'EL HADJ",
     img: "/images/plan2030.jpg",
     titre: "Trois tonnes, si le ciel suit",
     texte:
-      "Une activité saisonnière, qui dépend largement de la pluviométrie : environ trois tonnes par saison. Lui non plus n'a pas eu accès à une formation agricole. Deux profils similaires, un échantillon parmi tant d'autres agriculteurs — mais une production bien moindre pour nourrir tout un village... Alors, qu'en est-il pour notre Sénégal ?",
+      "Une activité saisonnière, qui dépend largement de la pluviométrie : environ trois tonnes par saison. Lui non plus n'a pas eu accès à une formation agricole. Deux profils similaires, un échantillon parmi tant d'autres agriculteurs  mais une production bien moindre pour nourrir tout un village... Alors, qu'en est-il pour notre Sénégal ?",
   },
 ];
 

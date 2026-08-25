@@ -175,7 +175,7 @@ export default function CarteZones() {
 
       <div className="max-w-4xl mx-auto px-6">
         <Question>
-          Et ceux qui cultivent ce riz, qui sont-ils — et dans quelles
+          Et ceux qui cultivent ce riz, qui sont-ils  et dans quelles
           conditions vivent-ils ?
         </Question>
       </div>

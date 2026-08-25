@@ -60,7 +60,7 @@ export default function PrixRiz() {
           importées comme locales, sous l'effet de crises internes (inondations,
           sécheresse) et externes (Covid-19, guerre en Ukraine, Moyen-Orient). Le
           parfumé importé reste le plus cher sur l'ensemble de la période. Au-delà
-          du prix, consommer local est aussi une affaire de goût — et sur ce
+          du prix, consommer local est aussi une affaire de goût  et sur ce
           terrain, l'importé l'emporte encore : « Le riz importé parfumé est plus
           intéressant à cuisiner », confie Salamata SY, banquière.
         </p>
