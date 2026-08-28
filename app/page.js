@@ -1,3 +1,4 @@
+import Couverture from "./components/Couverture";
 import Hero from "./components/Hero";
 import Producteurs from "./components/Producteurs";
 import Transition2029 from "./components/Transition2029";
@@ -15,6 +16,7 @@ import Equipe from "./components/Equipe";
 export default function Home() {
   return (
     <main>
+      <Couverture />
       <Hero />
       <Producteurs />
       <Transition2029 />
