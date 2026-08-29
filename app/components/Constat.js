@@ -38,7 +38,7 @@ export default function Constat() {
           </span>
         </div>
         <p className="font-sans text-xs text-ink/40 mt-4">
-          Source : DAPSA, 2024
+          Source : DAPSA, 2023
         </p>
       </Reveal>
 
