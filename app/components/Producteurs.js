@@ -13,14 +13,14 @@ const etapes = [
   },
   {
     label: "LA PARCELLE DE DEMBO",
-    img: "/images/pluie.jpg",
+    img: "/images/erosion.png",
     titre: "Une tonne par saison, une terre qui recule",
     texte:
       "Chaque saison, sa parcelle lui apporte environ une tonne de paddy. Mais les hectares se font plus rares : l'érosion côtière et la salinisation des sols grignotent les terres. Et cela ne suffit pas, l'objectif n'est pas de manger du paddy toute l'année : les enfants aiment mieux celui qui est importé, le parfumé.",
   },
   {
     label: "CASAMANCE · EL HADJ SAGNA",
-    img: "/images/erosion.png",
+    img: "/images/elhadj.jpeg",
     titre: "El Hadj Sagna, l'homme de la pluie",
     texte:
       "Toujours en Casamance, El Hadj Sagna poursuit la tradition : le riz dans les rizières, les autres céréales et légumineuses à la maison ou dans les parages, pour diminuer les dépenses. Environ deux hectares de riz pluvial, là encore pour l'autoconsommation.",
