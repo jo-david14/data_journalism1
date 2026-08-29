@@ -32,12 +32,9 @@ export default function Trajectoire() {
         </h2>
         <p className="text-xl leading-relaxed mb-12 font-sans text-ink/90">
 
-          Selon les données de l'ANSD (plateforme Open Data Sénégal), la
-          production de riz paddy passe d'environ 946 000 tonnes en 2016 à un
-          pic de 1,53 million de tonnes en 2023. Puis brutale chute : 946 000
-          tonnes en 2024, à peine plus en 2025. Une croissance réelle sur la
-          décennie, mais une trajectoire instable, à la merci des saisons et des
-          revers climatiques.
+          Bond en arrière de 8 ans : la production de riz paddy en 2024 est pratiquement identique à celle de 2016.
+
+Les progrès réalisés au cours des quatre premières années, culminant à 1,53 million de tonnes en 2023, se sont malheureusement érodés en 2024, avant une légère remontée en 2025. Une croissance moyenne réelle sur la décennie, mais une trajectoire instable, à la merci des saisons et des revers climatiques.
         </p>
         </div>
       </Reveal>
