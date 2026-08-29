@@ -20,7 +20,7 @@ const etapes = [
   },
   {
     label: "CASAMANCE · EL HADJ SAGNA",
-    img: "/images/elhadj.jpeg",
+    img: "/images/erosion.png",
     titre: "El Hadj Sagna, l'homme de la pluie",
     texte:
       "Toujours en Casamance, El Hadj Sagna poursuit la tradition : le riz dans les rizières, les autres céréales et légumineuses à la maison ou dans les parages, pour diminuer les dépenses. Environ deux hectares de riz pluvial, là encore pour l'autoconsommation.",
