@@ -6,31 +6,31 @@ import { useInView } from "framer-motion";
 const etapes = [
   {
     label: "CASAMANCE · DEMBO DIABANG",
-    img: "/images/plan2030.jpg",
+    img: "/images/riz.jpg",
     titre: "Dembo Diabang, un hectare en Casamance",
     texte:
-      "En Casamance, Dembo Diabang cultive le riz depuis l'enfance. Passé par l'école coranique, monogame, il exploite environ un hectare  d'abord pour l'autoconsommation du ménage.",
+      "En Casamance, Dembo Diabang cultive le riz depuis l'enfance. Sur son hectare, le paddy nourrit d'abord le ménage. Et comme le riz, les autres cultures servent à soutenir les dépenses : tout ou presque est autoconsommé.",
   },
   {
     label: "LA PARCELLE DE DEMBO",
-    img: "/images/riz.jpg",
-    titre: "Une tonne par saison",
+    img: "/images/pluie.jpg",
+    titre: "Une tonne par saison, une terre qui recule",
     texte:
-      "Chaque saison, sa parcelle lui apporte environ une tonne de paddy. La structure sanitaire la plus proche est à moins d'un kilomètre. Dembo n'a jamais reçu de formation agricole.",
+      "Chaque saison, sa parcelle lui apporte environ une tonne de paddy. Mais les hectares se font plus rares : l'érosion côtière et la salinisation des sols grignotent les terres. Et cela ne suffit pas, l'objectif n'est pas de manger du paddy toute l'année : les enfants aiment mieux celui qui est importé, le parfumé.",
   },
   {
     label: "CASAMANCE · EL HADJ SAGNA",
-    img: "/images/pluie.jpg",
+    img: "/images/elhadj.jpeg",
     titre: "El Hadj Sagna, l'homme de la pluie",
     texte:
-      "Toujours en Casamance, El Hadj Sagna cultive le riz depuis l'enfance. Niveau primaire, monogame, il exploite environ deux hectares de riz pluvial  là encore, pour l'autoconsommation.",
+      "Toujours en Casamance, El Hadj Sagna poursuit la tradition : le riz dans les rizières, les autres céréales et légumineuses à la maison ou dans les parages, pour diminuer les dépenses. Environ deux hectares de riz pluvial, là encore pour l'autoconsommation.",
   },
   {
     label: "LA PARCELLE D'EL HADJ",
-    img: "/images/plan2030.jpg",
-    titre: "Trois tonnes, si le ciel suit",
+    img: "/images/elhadj2.jpeg",
+    titre: "Le kadiandou contre le tracteur",
     texte:
-      "Une activité saisonnière, qui dépend largement de la pluviométrie : environ trois tonnes par saison. Lui non plus n'a pas eu accès à une formation agricole. Deux profils similaires, un échantillon parmi tant d'autres agriculteurs  mais une production bien moindre pour nourrir tout un village... Alors, qu'en est-il pour notre Sénégal ?",
+      "Environ trois tonnes par saison, si la pluie suit. Mais pendant que les autres utilisent des tracteurs et des astuces modernes, lui en est toujours au kadiandou, et produit moins. Il faut donc continuer à mixer riz local et riz importé. Ce qu'il demande ? Des tracteurs, pour produire plus et vendre le reste. Deux profils, un même constat : produire trop peu pour nourrir le pays. Alors, qu'en est-il pour notre Sénégal ?",
   },
 ];
 

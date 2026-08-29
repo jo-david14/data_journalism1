@@ -6,7 +6,7 @@ export default function Conclusion() {
       <div className="max-w-4xl mx-auto px-6">
         <Reveal>
           <h2 className="text-3xl md:text-4xl font-serif font-bold mb-10 leading-snug">
-            Alors, 2029 ?
+            Alors, 2030 ?
           </h2>
 
           <p className="text-xl leading-relaxed mb-6 font-sans text-ink/90">

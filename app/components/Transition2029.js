@@ -6,7 +6,7 @@ export default function Transition2029() {
       <div className="max-w-3xl mx-auto px-6 text-center">
         <Reveal>
           <p className="big-number text-7xl md:text-9xl text-ocre mb-10">
-            2029
+            2030
           </p>
           <p className="text-xl md:text-2xl font-serif leading-relaxed text-ink/90 mb-6">
             Le Sénégal s&apos;est fixé un objectif : atteindre

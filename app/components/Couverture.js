@@ -22,7 +22,7 @@ export default function Couverture() {
       <div className="absolute inset-0 z-10 flex flex-col items-center justify-center text-center px-6">
         <Reveal>
           <p className="uppercase tracking-[0.35em] text-[11px] md:text-sm text-paper/80 font-sans font-bold mb-6 md:mb-8">
-            Autosuffisance en riz · Horizon 2029
+           
           </p>
         </Reveal>
 
