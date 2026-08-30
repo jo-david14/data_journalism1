@@ -32,7 +32,7 @@ export default function Constat() {
         </h2>
 
         <p className="text-xl leading-relaxed mb-6 font-sans text-ink/90">
-       Difficile d’imaginer un « Thiébou dieune » sans riz. Le plat national, fierté de toutes les tables, dit à lui seul l’attachement du pays à cette céréale : chaque Sénégalais en consomme en moyenne 90 kg par an, selon la FAO. Et cette demande ne cesse de grimper, portée par une population qui croît de 2,91 % chaque année. Nourrir tout ce monde n’est pas qu’une affaire de producteurs. Cela concerne aussi les consommateurs, les commerçants, les instances de régulation : toute une chaîne qui doit suivre le rythme. Or en 2023, la production locale ne couvrait que 52 % des besoins nationaux, selon la DAPSA. Le reste, il a fallu l’importer. Une dépendance que le Sénégal veut justement inverser. Les chiffres de l’ANSD racontent une histoire heurtée. 
+       Difficile d’imaginer un « Thiébou dieune » sans riz. Le plat national, fierté de toutes les tables, dit à lui seul l’attachement du pays à cette céréale : chaque Sénégalais en consomme en moyenne 90 kg par an, selon la FAO. Et cette demande ne cesse de grimper, portée par une population qui croît de 2,5 % chaque année. Nourrir tout ce monde n’est pas qu’une affaire de producteurs. Cela concerne aussi les consommateurs, les commerçants, les instances de régulation : toute une chaîne qui doit suivre le rythme. Or en 2023, la production locale ne couvrait que 52 % des besoins nationaux, selon la DAPSA. Le reste, il a fallu l’importer. Une dépendance que le Sénégal veut justement inverser. Les chiffres de l’ANSD racontent une histoire heurtée. 
         </p>
 
         <p className="text-xl leading-relaxed mb-12 font-sans text-ink/90">

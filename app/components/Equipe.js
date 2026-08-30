@@ -3,7 +3,7 @@ import { useState } from 'react'
 
 const createurs = [
   {
-    img: '/images/jonathan.jpg',
+    img: '/images/jo.jpg',
     nom: 'Jonathan David Manga',
     role: 'Élève Ingénieur Statisticien Économiste',
     contribution: 'Analyse des données'
@@ -15,7 +15,7 @@ const createurs = [
   //   contribution: 'Visualisation de données & Intégration UI'
   // },
   {
-    img: '/images/karel.jpg', // Remplace par le chemin de la photo du 3e membre
+    img: '/images/rebecca2.png', // Remplace par le chemin de la photo du 3e membre
     nom: 'Rebecca Kane', // À personnaliser
     role: 'Journaliste au CESTI',
     contribution: 'Rédaction' // À personnaliser
