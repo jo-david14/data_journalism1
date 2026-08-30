@@ -8,8 +8,8 @@ const Plot = dynamic(() => import("react-plotly.js"), { ssr: false });
 
 const annees = [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023];
 
-const rendementBrut = [3331, 3298, 3668, 3344, 3343, 3469, 3784, 3835];
-const superficieBrute = [283894, 307459, 315217, 345596, 403727, 388087, 372413, 398151];
+const rendementBrut = [3819, 3354, 3292, 3594, 3343, 3482, 3784, 3831];
+const superficieBrute = [237300, 283501, 305934, 315217, 403727, 380993, 372413, 398193];
 
 const rendementIndexe = rendementBrut.map(
   (v) => (v / rendementBrut[0]) * 100
@@ -27,7 +27,7 @@ export default function SuperficieRendement() {
           Plus de terres cultivées... plus de rendement ?
         </h2>
         <p className="text-xl leading-relaxed mb-12 font-sans text-ink/90">
-          Selon l'ANSD, l'agriculture s'appuie encore sur une croissance extensive : la superficie cultivée progresse de 4,95 % par an en moyenne (de 283 894 à 398 151 hectares entre 2016 et 2023), s'accroissant bien plus vite que les rendements. Cette dépendance à l'extension continue des terres montre ses limites face à la pression démographique, qui exige aujourd'hui des techniques plus innovantes pour produire davantage sur une même surface.
+        La réponse est sans appel. Entre 2016 et 2023, la superficie cultivée passe de 237 300 à 398 193 hectares, selon la DAPSA (campagnes agricoles), soit une progression moyenne de 7,62&nbsp;% par an, bien supérieure à celle des rendements qui est de 0,05&nbsp;%. L’agriculture sénégalaise reste donc largement extensive : on gagne du terrain plus qu’on ne l’exploite mieux. Une stratégie qui montre déjà ses limites. Face à une population toujours plus nombreuse, étendre les surfaces ne suffira pas éternellement. Il faudra, tôt ou tard, produire davantage sur une terre équivalente.
         </p>
         </div>
       </Reveal>
@@ -94,12 +94,7 @@ export default function SuperficieRendement() {
         </div>
       </Reveal>
 
-      <div className="max-w-4xl mx-auto px-6">
-        <Question>
-          Mais ces terres et cette production, où se trouvent-elles donc sur
-          le territoire ?
-        </Question>
-      </div>
+  
     </section>
   );
 }

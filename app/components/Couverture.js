@@ -4,7 +4,7 @@ import Reveal from "./Reveal";
 export default function Couverture() {
   return (
     <section className="relative min-h-[100svh] w-full overflow-hidden bg-ink text-paper">
-      {/* Visuel principal : presque toute la hauteur disponible */}
+      {/* Photographie immersive plein écran */}
       <div className="absolute inset-0">
         <Image
           src="/images/rice.jpg"
@@ -14,36 +14,39 @@ export default function Couverture() {
           className="object-cover"
           sizes="100vw"
         />
-        {/* Voile léger sur l'ensemble de l'image pour le contraste du texte */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/25 to-black/55" />
+        {/* Assombrissement latéral gauche pour la lisibilité, transparent vers la droite */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
       </div>
 
-      {/* Texte superposé directement au visuel — aucun panneau, aucune carte */}
-      <div className="absolute inset-0 z-10 flex flex-col items-center justify-center text-center px-6">
-        <Reveal>
-          <p className="uppercase tracking-[0.35em] text-[11px] md:text-sm text-paper/80 font-sans font-bold mb-6 md:mb-8">
-           
-          </p>
-        </Reveal>
+      {/* Bloc éditorial aligné à gauche, sur la zone sombre de l'image */}
+      <div className="relative z-10 min-h-[100svh] max-w-6xl mx-auto px-6 md:px-12 flex flex-col justify-center">
+        <div className="max-w-2xl lg:max-w-3xl">
+          <Reveal>
+            <h1 className="font-sans font-extrabold text-paper text-5xl sm:text-6xl md:text-7xl leading-[1.05] tracking-tight mb-6 md:mb-8 drop-shadow-lg">
+              Auto-suffisance en riz&nbsp;:
+              <br />
+              La promesse de 2029
+              <br />
+              à l&apos;épreuve des chiffres
+            </h1>
+          </Reveal>
 
-        <Reveal delay={0.15}>
-          <h1 className="font-serif font-bold text-paper leading-[1.05] text-[13vw] sm:text-[11vw] md:text-7xl lg:text-8xl max-w-6xl">
-            Le marché sénégalais
-            <br />
-            du riz, vers une{" "}
-            <em className="italic text-ocre-light">autonomie</em>
-            <br />
-            <em className="italic text-ocre-light">réussie</em>&nbsp;?
-          </h1>
-        </Reveal>
-
-        <Reveal delay={0.3}>
-          <p className="mt-8 md:mt-10 max-w-xl text-sm sm:text-base md:text-lg text-paper/80 font-sans leading-relaxed">
-            Production, superficies, prix, conditions de vie :
-            une enquête datajournalistique sur les chiffres d&apos;une
-            promesse nationale.
-          </p>
-        </Reveal>
+          <Reveal delay={0.2}>
+            <p className="font-sans text-lg sm:text-xl md:text-2xl font-normal leading-[1.6] text-paper/90 drop-shadow max-w-xl lg:max-w-2xl">
+              Ces derniers mois, dans les entrepôts du Sénégal, des tonnes de
+              riz local sont toujours en stockage, faute d&apos;acheteurs. En
+              cause : des stocks saturés de riz importé, au point que
+              l&apos;État a dû suspendre les importations pendant un mois, en
+              juillet 2026. Une scène presque absurde, qui résume un paradoxe
+              bien réel : le pays veut atteindre l&apos;autosuffisance en riz
+              d&apos;ici 2029, mais peine encore à écouler ce qu&apos;il
+              produit. Entre champs qui s&apos;étendent, rendements à la traîne
+              et consommateurs partagés, cet objectif est-il vraiment à portée
+              de main ?
+            </p>
+          </Reveal>
+        </div>
       </div>
 
       {/* Indicateur de défilement */}

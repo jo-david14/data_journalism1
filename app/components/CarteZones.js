@@ -3,7 +3,6 @@
 import { useState, useEffect } from "react";
 import dynamic from "next/dynamic";
 import Reveal from "./Reveal";
-import Question from "./Question";
 
 const MapContainer = dynamic(
   () => import("react-leaflet").then((m) => m.MapContainer),
@@ -90,15 +89,50 @@ export default function CarteZones() {
       <Reveal>
         <div className="max-w-4xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-serif font-bold mb-8 leading-snug">
-          Deux Sénégal du riz
+          Trois terroirs pour un même riz
         </h2>
         <p className="text-xl leading-relaxed mb-12 font-sans text-ink/90">
-          La production, bien qu'hétérogène à l'échelle du territoire, se concentre
-          dans trois zones agroécologiques : la vallée du fleuve Sénégal, où la
-          présence du fleuve réduit la dépendance à la pluviométrie et permet
-          l'irrigation ; la Casamance, zone la plus humide du pays, vouée au riz
-          pluvial ; et le bassin arachidier. Les autres zones restent
-          minoritaires, avec 1,84% de la production en 2025.
+          Mais où poussent donc ces rizières ? La production, loin d&apos;être
+          uniforme, se concentre dans trois zones agroécologiques. Le long du
+          fleuve Sénégal, le fleuve prend le relais d&apos;une pluie plus rare
+          et permet l&apos;irrigation. En Casamance, région la plus humide du
+          pays, c&apos;est le riz pluvial qui domine. Le bassin arachidier
+          complète ce trio. Partout ailleurs, la production reste marginale : à
+          peine 1,84 % du total en 2025.
+        </p>
+        </div>
+      </Reveal>
+
+      <Reveal delay={0.05}>
+        <div className="max-w-4xl mx-auto px-6">
+        <p className="text-xl leading-relaxed mb-8 font-sans text-ink/90">
+          Vallée du fleuve, Casamance, bassin arachidier : ces terres rizicoles
+          sont aussi, historiquement, celles où les services publics arrivent
+          en dernier. Depuis 2020, l&apos;État tente de resserrer cet écart.
+        </p>
+        <p className="uppercase tracking-widest text-xs text-green font-sans mb-3">
+          Sur le front de la santé
+        </p>
+        <p className="text-xl leading-relaxed mb-8 font-sans text-ink/90">
+          En Casamance, les infirmiers d’État bondissent de 70,73 %, passant de 164 en 2016 à 280 en 2022. Le nombre de gynécologues grimpe de 3 à 10, tandis que les postes de santé progressent de 20,79 %.
+        </p>
+
+        <p className="uppercase tracking-widest text-xs text-green font-sans mb-3">
+          L&apos;eau, plus proche des foyers
+        </p>
+        <p className="text-xl leading-relaxed mb-8 font-sans text-ink/90">
+          En milieu rural, les robinets publics (de 20,2&nbsp;% à 8,8&nbsp;%)
+          et les puits non protégés (de 21,9&nbsp;% à 15,4&nbsp;%) reculent,
+          au profit des robinets installés directement dans les logements, qui
+          grimpent de 34,8&nbsp;% à 59,2&nbsp;%.
+        </p>
+
+        <p className="uppercase tracking-widest text-xs text-green font-sans mb-3">
+          La lumière arrive dans les rizières
+        </p>
+        <p className="text-xl leading-relaxed font-sans text-ink/90">
+          Le taux d&apos;électrification rural a plus que doublé entre 2016 et
+          2023, pour atteindre 65,58&nbsp;%.
         </p>
         </div>
       </Reveal>
@@ -172,13 +206,6 @@ export default function CarteZones() {
         </p>
         </div>
       </Reveal>
-
-      <div className="max-w-4xl mx-auto px-6">
-        <Question>
-          Et ceux qui cultivent ce riz, qui sont-ils  et dans quelles
-          conditions vivent-ils ?
-        </Question>
-      </div>
     </section>
   );
 }

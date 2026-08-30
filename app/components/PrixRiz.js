@@ -50,19 +50,10 @@ export default function PrixRiz() {
       <Reveal>
         <div className="max-w-4xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-serif font-bold mb-8 leading-snug">
-          Citoyen sénégalais et riz local : Je t'aime, moi non plus 
+          Le cœur (et le porte-monnaie) des consommateurs balancent
         </h2>
         <p className="text-xl leading-relaxed mb-10 font-sans text-ink/90">
-       Être souverain sur son alimentation, c'est aussi décider de consommer local.
-          Mais cette ambition est freinée par la dynamique des prix : depuis 2022,
-          le riz local est devenu plus cher que le riz importé ordinaire. Depuis
-          2016, les prix au détail progressent en effet pour les trois catégories,
-          importées comme locales, sous l'effet de crises internes (inondations,
-          sécheresse) et externes (Covid-19, guerre en Ukraine, Moyen-Orient). Le
-          parfumé importé reste le plus cher sur l'ensemble de la période. Au-delà
-          du prix, consommer local est aussi une affaire de goût  et sur ce
-          terrain, l'importé l'emporte encore : « Le riz importé parfumé est plus
-          intéressant à cuisiner », confie Salamata SY, banquière.
+       Produire davantage, c’est bien. Mais ce riz trouvera-t-il preneur face à l’importé ? Consommer local, c’est aussi un acte de souveraineté, une ambition que la réalité des prix vient compliquer. Depuis 2022, le riz local coûte plus cher que le riz importé ordinaire. Depuis 2016 déjà, les prix au détail grimpent pour les trois catégories de riz, importé ordinaire, importé parfumé et local, sous l’effet de crises à répétition : inondations et sécheresse au Sénégal, Covid-19, guerre en Ukraine et Moyen-Orient à l’international. Sur toute la période, c’est toutefois le riz parfumé importé qui reste le plus cher des trois. Au-delà du porte-monnaie, il y a aussi une question de goût. Et sur ce terrain, l’importé garde une longueur d’avance. «&nbsp;Le riz importé parfumé est plus intéressant à cuisiner&nbsp;», confie Salamata Sy, banquière.
         </p>
         </div>
       </Reveal>

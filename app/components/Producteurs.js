@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import { useInView } from "framer-motion";
+import Reveal from "./Reveal";
 
 const etapes = [
   {
@@ -16,21 +17,21 @@ const etapes = [
     img: "/images/erosion.png",
     titre: "Une tonne par saison, une terre qui recule",
     texte:
-      "Chaque saison, sa parcelle lui apporte environ une tonne de paddy. Mais les hectares se font plus rares : l'érosion côtière et la salinisation des sols grignotent les terres. Et cela ne suffit pas, l'objectif n'est pas de manger du paddy toute l'année : les enfants aiment mieux celui qui est importé, le parfumé.",
+      "Chaque saison, sa parcelle lui apporte environ une tonne de paddy. Mais les hectares se font plus rares : « on a de moins en moins d'hectares à cause de l'érosion côtière et de la salinisation des sols ». Ce qu'il demande : de l'aide pour lutter contre l'érosion et le sel.",
   },
   {
     label: "CASAMANCE · EL HADJ SAGNA",
     img: "/images/elhadj.jpeg",
     titre: "El Hadj Sagna, l'homme de la pluie",
     texte:
-      "Toujours en Casamance, El Hadj Sagna poursuit la tradition : le riz dans les rizières, les autres céréales et légumineuses à la maison ou dans les parages, pour diminuer les dépenses. Environ deux hectares de riz pluvial, là encore pour l'autoconsommation.",
+    "Toujours en Casamance, El Hadj Sagna poursuit la tradition : « le riz dans les rizières, les autres céréales et légumineuses à la maison ou dans les parages, pour diminuer les dépenses ». Sur ses deux hectares de riz pluvial, il récolte environ trois tonnes par saison, si la pluie suit, là encore pour l'autoconsommation."
   },
   {
     label: "LA PARCELLE D'EL HADJ",
     img: "/images/elhadj2.jpeg",
     titre: "Le kadiandou contre le tracteur",
     texte:
-      "Environ trois tonnes par saison, si la pluie suit. Mais pendant que les autres utilisent des tracteurs et des astuces modernes, lui en est toujours au kadiandou, et produit moins. Il faut donc continuer à mixer riz local et riz importé. Ce qu'il demande ? Des tracteurs, pour produire plus et vendre le reste. Deux profils, un même constat : produire trop peu pour nourrir le pays. Alors, qu'en est-il pour notre Sénégal ?",
+    "Mais « jusqu'à présent, on utilise le kadiandou, pendant que les autres utilisent des tracteurs. De ce fait, on produit moins ». Il faut donc continuer à mixer riz local et riz importé. Ce qu'il demande ? Des tracteurs, pour produire plus et vendre le reste.",
   },
 ];
 
@@ -73,6 +74,15 @@ export default function Producteurs() {
   return (
     <section className="bg-[#EAE9E9] text-ink py-8 md:py-10">
       <div className="max-w-6xl mx-auto px-6">
+        <Reveal>
+          <div className="text-center mb-14 md:mb-20">
+            <h2 className="text-3xl md:text-5xl font-serif font-bold text-ink leading-snug">
+              À la rencontre de nos deux
+              <br className="hidden md:block" /> agriculteurs casamancais
+            </h2>
+          </div>
+        </Reveal>
+
         <div className="grid md:grid-cols-[0.9fr_1.1fr] gap-10 relative">
           <div className="pb-[20vh]">
             {etapes.map((etape, i) => (

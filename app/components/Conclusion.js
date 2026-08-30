@@ -6,28 +6,12 @@ export default function Conclusion() {
       <div className="max-w-4xl mx-auto px-6">
         <Reveal>
           <h2 className="text-3xl md:text-4xl font-serif font-bold mb-10 leading-snug">
-            Alors, 2030 ?
+            Plus que trois ans pour y croire
           </h2>
 
           <p className="text-xl leading-relaxed mb-6 font-sans text-ink/90">
-            Le riz, aliment de base des plats les plus connus du Sénégal, soulève des enjeux à la fois sanitaires et économiques.
-
-Les capacités de production du pays sont encore loin d’être suffisantes pour nourrir ses 19 millions d’habitants.
-
-
-
-
+           Le riz, aliment le plus simple qui soit, cristallise pourtant des enjeux sanitaires et économiques bien plus vastes. Avec <strong>19 millions d&apos;habitants</strong> à nourrir, le Sénégal ne peut pas encore se reposer sur sa seule production. Produire local, c&apos;est renforcer sa souveraineté alimentaire et garantir une alimentation de qualité. Mais que faire quand les prix, et les habitudes, tirent dans l&apos;autre sens ? À trois ans de l&apos;échéance, la réponse sénégalaise tient en un mot : persévérer. <strong>Et surtout, ne pas lâcher ses producteurs.</strong>
           </p>
-
-          <p className="text-xl leading-relaxed mb-6 font-sans text-ink/90">
-          Produire localement, c&apos;est bien sûr renforcer sa souveraineté alimentaire et contribuer à une alimentation de qualité. Mais que faire lorsque les prix et les préférences des consommateurs s&apos;y opposent ?
-          </p>
-
-          <p className="text-xl leading-relaxed mb-10 font-sans text-ink/90">
-              Au Sénégal, désormais, de redoubler d&apos;efforts et de soutenir ses producteurs pour atteindre l&apos;objectif.
-          </p>
-
-         
         </Reveal>
       </div>
     </section>
