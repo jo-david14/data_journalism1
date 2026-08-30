@@ -34,16 +34,9 @@ export default function Couverture() {
 
           <Reveal delay={0.2}>
             <p className="font-sans text-lg sm:text-xl md:text-2xl font-normal leading-[1.6] text-paper/90 drop-shadow max-w-xl lg:max-w-2xl">
-              Ces derniers mois, dans les entrepôts du Sénégal, des tonnes de
-              riz local sont toujours en stockage, faute d&apos;acheteurs. En
-              cause : des stocks saturés de riz importé, au point que
-              l&apos;État a dû suspendre les importations pendant un mois, en
-              juillet 2026. Une scène presque absurde, qui résume un paradoxe
-              bien réel : le pays veut atteindre l&apos;autosuffisance en riz
-              d&apos;ici 2030, mais peine encore à écouler ce qu&apos;il
-              produit. Entre champs qui s&apos;étendent, rendements à la traîne
-              et consommateurs partagés, cet objectif est-il vraiment à portée
-              de main ?
+            Ces derniers mois, dans les entrepôts du Sénégal, des tonnes de riz local sont toujours stockées, faute d’acheteurs. En cause: un marché saturé par une forte importation de riz, au point que l’État a dû suspendre les importations pendant un mois, à compter du 8 juillet 2026, afin de faciliter l’écoulement des 37 000 tonnes de riz stockées dans les rizeries locales.
+
+Une scène presque absurde, qui résume un paradoxe bien réel : le pays veut atteindre l’autosuffisance en riz d’ici 2030, mais peine encore à écouler ce qu’il produit. Entre champs qui s’étendent, rendements à la traîne et consommateurs partagés, cet objectif est-il vraiment à portée de main ?
             </p>
           </Reveal>
         </div>

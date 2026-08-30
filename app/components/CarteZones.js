@@ -89,16 +89,16 @@ export default function CarteZones() {
       <Reveal>
         <div className="max-w-4xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-serif font-bold mb-8 leading-snug">
-          Trois terroirs pour un même riz
+          Deux terroirs pour un même riz
         </h2>
         <p className="text-xl leading-relaxed mb-12 font-sans text-ink/90">
           Mais où poussent donc ces rizières ? La production, loin d&apos;être
-          uniforme, se concentre dans trois zones agroécologiques. Le long du
+          uniforme, se concentre dans deux zones agroécologiques. Le long du
           fleuve Sénégal, le fleuve prend le relais d&apos;une pluie plus rare
           et permet l&apos;irrigation. En Casamance, région la plus humide du
           pays, c&apos;est le riz pluvial qui domine. Le bassin arachidier
           complète ce trio. Partout ailleurs, la production reste marginale : à
-          peine 1,84 % du total en 2025.
+          peine 1,84% du total en 2025.
         </p>
         </div>
       </Reveal>
@@ -106,7 +106,7 @@ export default function CarteZones() {
       <Reveal delay={0.05}>
         <div className="max-w-4xl mx-auto px-6">
         <p className="text-xl leading-relaxed mb-8 font-sans text-ink/90">
-          Vallée du fleuve, Casamance, bassin arachidier : ces terres rizicoles
+          Vallée du fleuve, Casamance : ces terres rizicoles
           sont aussi, historiquement, celles où les services publics arrivent
           en dernier. Depuis 2020, l&apos;État tente de resserrer cet écart.
         </p>
