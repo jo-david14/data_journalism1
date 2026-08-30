@@ -26,7 +26,7 @@ export default function Couverture() {
             <h1 className="font-sans font-extrabold text-paper text-5xl sm:text-6xl md:text-7xl leading-[1.05] tracking-tight mb-6 md:mb-8 drop-shadow-lg">
               Auto-suffisance en riz&nbsp;:
               <br />
-              La promesse de 2029
+              La promesse de 2030
               <br />
               à l&apos;épreuve des chiffres
             </h1>
@@ -40,7 +40,7 @@ export default function Couverture() {
               l&apos;État a dû suspendre les importations pendant un mois, en
               juillet 2026. Une scène presque absurde, qui résume un paradoxe
               bien réel : le pays veut atteindre l&apos;autosuffisance en riz
-              d&apos;ici 2029, mais peine encore à écouler ce qu&apos;il
+              d&apos;ici 2030, mais peine encore à écouler ce qu&apos;il
               produit. Entre champs qui s&apos;étendent, rendements à la traîne
               et consommateurs partagés, cet objectif est-il vraiment à portée
               de main ?
