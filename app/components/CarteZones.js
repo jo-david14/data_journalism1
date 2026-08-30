@@ -98,7 +98,7 @@ export default function CarteZones() {
           et permet l&apos;irrigation. En Casamance, région la plus humide du
           pays, c&apos;est le riz pluvial qui domine. Le bassin arachidier
           complète ce trio. Partout ailleurs, la production reste marginale : à
-          peine 1,84% du total en 2025.
+          peine 3% du total en 2025.
         </p>
         </div>
       </Reveal>
