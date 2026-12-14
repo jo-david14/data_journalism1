@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Riz sénégalais : la promesse de 2029 tient-elle la route ?
 
-## Getting Started
+Enquête de datajournalisme sur la production du riz au Sénégal, les superficies cultivées, les rendements, les prix, les zones de production et les enjeux d'autosuffisance alimentaire.
 
-First, run the development server:
+Cette application Next.js présente les principaux constats issus du traitement des données et met les chiffres en perspective avec les ambitions sénégalaises pour 2029.
+
+## Contenu du site
+
+- État des lieux de la production rizicole
+- Évolution des superficies et des rendements
+- Cartographie des zones de production
+- Témoignages et portraits de producteurs
+- Analyse des prix du riz
+- Conclusion sur les perspectives d'autosuffisance
+- Présentation de l'équipe de réalisation
+
+## Technologies
+
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- Framer Motion
+- Leaflet / React Leaflet
+- Plotly / React Plotly
+
+## Installation
+
+Pré-requis : Node.js 20 ou supérieur.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrir ensuite [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Scripts disponibles
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev    # serveur de développement
+npm run build  # build de production
+npm run start  # démarrage du build
+npm run lint   # analyse du code avec ESLint
+```
 
-## Learn More
+## Structure principale
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/
+├── components/       # Sections et visualisations de l'enquête
+├── layout.js         # Mise en page globale
+├── page.js           # Assemblage des sections
+└── globals.css       # Styles globaux
+public/
+├── data/             # Jeux de données utilisés par le site
+└── images/           # Ressources visuelles
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Données et sources
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Les données sont analysées dans les fichiers du dépôt, notamment les jeux présents dans `public/data/` et le classeur `Fichier de traitement.xlsm`. Le résumé journalistique de l'enquête est disponible dans `Resume_enquete_riz_senegal.docx`.
 
-## Deploy on Vercel
+## Équipe
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Jonathan David Manga** — Élève Ingénieur Statisticien Économiste, analyse des données
+- **Rebecca Kane** — Journaliste au CESTI, rédaction
